@@ -1,6 +1,0 @@
-Olá Mundo
-Teste
-de
-Diff
-de
-arquivo
